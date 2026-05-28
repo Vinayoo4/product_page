@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env
+
+# Backend
+backend/dist/
+backend/node_modules/
+backend/src/**/*.js
+backend/src/**/*.js.map
+backend/src/**/*.d.ts
+backend/src/**/*.d.ts.map
+backend_output.log
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
+frontend/.env
+frontend/.env.*
+frontend/*.local
+
+# Data
+data/users/*.json
+data/product/*.json
+data/admin/*.json
+data/audit/*.json
+data/content/*.json
+data/settings/*.json
+!data/seed/
